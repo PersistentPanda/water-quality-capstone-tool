@@ -21,7 +21,7 @@ data/recommendations.csv    Fourteen treatment rules; conditions reference param
 data/public_water_data.csv  Cleaned EPA/USGS data for the Power BI dashboard (created by tools/build_public_data.py)
 tools/build_public_data.py  Downloads and cleans Water Quality Portal data into the file above
 tests/                      Test cases written against the requirements document (James)
-docs/                       Requirements document and design document
+docs/                       Requirements document, design document, and test plan document
 ```
 
 ## Run it
